@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Text Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="editor-container">
+        <header class="toolbar">
+            <div class="color-picker">
+                <button class="color-btn" data-color="#ff4b4b" style="background-color: #ff4b4b;" title="Red"></button>
+                <button class="color-btn" data-color="#4b8bff" style="background-color: #4b8bff;" title="Blue"></button>
+                <button class="color-btn" data-color="#4bff8b" style="background-color: #4bff8b;" title="Green"></button>
+                <button class="color-btn" data-color="#ffb84b" style="background-color: #ffb84b;" title="Orange"></button>
+                <button class="color-btn" data-color="#b84bff" style="background-color: #b84bff;" title="Purple"></button>
+                <button class="color-btn" data-color="#ffffff" style="background-color: #ffffff; border: 1px solid #444;" title="White"></button>
+            </div>
+        </header>
+        <div class="editor-content" contenteditable="true" spellcheck="false">
+            <p>Start typing here...</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
